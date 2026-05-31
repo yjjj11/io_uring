@@ -1,0 +1,11 @@
+# Build artifacts
+server
+server_test
+server_asan
+*.o
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
